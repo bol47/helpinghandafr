@@ -1,0 +1,15 @@
+# Deployment Configuration
+
+# This file provides quick reference for deployment commands
+
+# Static Export (for shared hosting like Hostinger)
+export: npm run export
+
+# Standalone Build (for VPS/Docker)
+standalone: BUILD_MODE=standalone npm run build
+
+# Development
+dev: npm run dev
+
+# Production Start
+start: npm start
